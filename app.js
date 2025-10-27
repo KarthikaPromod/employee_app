@@ -14,7 +14,7 @@ app.use(cors());
 app.use(express.static(path.join(__dirname, 'dist/Frontend')));
 
 // Task2: create mongoDB connection
-const mongoURI = 'mongodb+srv://jualaju28:spider_man.28@cluster0.0cfbxic.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
+const mongoURI = 'mongodb+srv://jehathottungal_db_user:7BJ4hUwBsgGnxHnf@cluster0.g74czq3.mongodb.net/?appName=Cluster0';
 
 mongoose.connect(mongoURI)
 .then(() => console.log('MongoDB connected successfully'))
